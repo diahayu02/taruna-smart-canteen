@@ -45,5 +45,4 @@ app.*.map.json
 /android/app/release
 
 # Widget Preview related
-.widget_preview/
-firebase.json
+.widget_preview/android/app/google-services.json
